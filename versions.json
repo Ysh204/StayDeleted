@@ -1,0 +1,26 @@
+{
+  "goose": {
+    "version": "1.64.0",
+    "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-x86_64-pc-windows-msvc.zip",
+    "digest": "sha256:a02da1200886369806c601bc0772acfdd8da6814d20b936a6ff3928b6537ba60",
+    "exe": "goose-package/goose.exe"
+  },
+  "opencode": {
+    "version": "2.7.0",
+    "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-x64.zip",
+    "digest": "sha256:f4c6984bf4c2a1992ddaba521ffb6d2010928257b625a73c503f7f793c0dd7fa",
+    "exe": "opencode.exe"
+  },
+  "cline": {
+    "version": "3.0.77",
+    "url": "https://registry.npmjs.org/@cline/cli-windows-x64/-/cli-windows-x64-3.0.77.tgz",
+    "digest": "sha512-n8tsnit8HBv2ux4fZstKSMHrq59mZak4r1vDiZ+jVNyYWkWhZvOM+WvOgsMcqkaDaGXcgt7PRjlbaVfWN0/nGA==",
+    "exe": "package/bin/cline.exe"
+  },
+  "kilo": {
+    "version": "7.11.3",
+    "url": "https://registry.npmjs.org/@kilocode/cli-windows-x64/-/cli-windows-x64-7.11.3.tgz",
+    "digest": "sha512-tYFT3NzYqSbaRWeUQbvTrnHVsGYwPknTchdO/TmVAJx2g5QXf4vXh5TiTVbM+OfGBItDmBJafNUBOSX09vzUgw==",
+    "exe": "package/bin/kilo.exe"
+  }
+}
